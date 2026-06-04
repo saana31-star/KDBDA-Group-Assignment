@@ -117,8 +117,8 @@
         <parameter key="default" value="average"/>
         <list key="columns"/>
       </operator>
-      <operator activated="true" class="write_csv" compatibility="12.1.001" expanded="true" height="82" name="Write CSV" width="90" x="380" y="340">
-        <parameter key="csv_file" value="steam_games_cleaned.csv"/>
+      <operator activated="true" class="write_csv" compatibility="12.1.001" expanded="true" height="82" name="Write CSV" width="90" x="313" y="340">
+        <parameter key="csv_file" value="C:/Users/Deme/Downloads/steam_games_cleaned.csv"/>
         <parameter key="column_separator" value=","/>
         <parameter key="write_attribute_names" value="true"/>
         <parameter key="quote_nominal_values" value="true"/>
